@@ -40,6 +40,7 @@ Example:
    - min: **2700**
    - max: **6000**
    - step: **1**
+   
    NB: `min` and `max` color temperatures depend on your led/light, so adjust the values if necessary.
 3. Copy the `template_light_cwww.yaml` file or its content into your configuration files, see the [template light docs](https://www.home-assistant.io/integrations/light.template) for how to integrate it into your existing configuration
 4. Replace all the `ALL_CAPS` labels in the template file with your own values
